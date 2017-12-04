@@ -1,4 +1,4 @@
 Welcome to the KullabergCitizenScience wiki!
 
 # News
-postHackathon
+[postHackathon](Hackathon-Completed-&-Master-Branch-News)
